@@ -27,7 +27,7 @@ A comprehensive university database system for managing students, teachers, cour
 ### Installation
 1. Clone the repository
    ```bash
-    git clone https://github.com/AmirrezaSaadi/school-database.git
+    git clone https://github.com/AmirrezaSaadi/university-enrollment-database.git
    ```
 2. Run the schema:
    ```bash
