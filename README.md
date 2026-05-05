@@ -1,0 +1,41 @@
+# SchoolDB - University Database Project
+
+## Description
+A comprehensive university database system for managing students, teachers, courses, and enrollments. Built with MariaDB for academic purposes.
+
+## Technologies
+- **Database**: MariaDB/MySQL
+- **GUI Tool**: DBeaver
+
+## Schema Structure
+- **Departments**: Academic departments
+- **Students**: Student information
+- **Teachers**: Faculty members
+- **Courses**: Available courses
+- **Classes**: Course instances per semester
+- **Enrollments**: Student registrations and grades
+
+## Entity Relationship Diagram
+![ER Diagram](docs/ER_diagram.png)
+
+## Setup Instructions
+
+### Prerequisites
+- MariaDB (10.x or higher) or MySQL
+- DBeaver (recommended) or any SQL client
+
+### Installation
+1. Clone the repository
+   ```bash
+    git clone https://github.com/AmirrezaSaadi/school-database.git
+   ```
+2. Run the schema:
+   ```bash
+   mysql -u root -p < database/01_schema.sql
+   ```
+3. Load the data:
+   ```bash
+   mysql -u root -p < database/02_data.sql
+   ```
+### Sample Queries
+    See database/03_queries.sql for example queries.
