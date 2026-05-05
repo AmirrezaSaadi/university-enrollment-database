@@ -27,19 +27,28 @@ A comprehensive university database system for managing students, teachers, cour
 
 ### Installation
 1. Clone the repository
-  
+
    ```bash
     git clone https://github.com/AmirrezaSaadi/university-enrollment-database.git
    ```
-2. Run the schema:
-   
+3. Run the schema:
+
    ```bash
    mysql -u root -p < database/01_schema.sql
    ```
-3. Load the data:
-   
+4. Load the data:
+
    ```bash
    mysql -u root -p < database/02_data.sql
    ```
+
+### Reset Database
+To completely reset the database (drop and recreate with fresh data), run:
+
+```bash
+mysql -u root -p < scripts/reset_database.sql
+```
+Or execute the [`scripts/reset_database.sql`](scripts/reset_database.sql) file in your SQL client.
+
 ### Sample Queries
 See [`database/03_queries.sql`](database/03_queries.sql) for example queries.
