@@ -19,6 +19,8 @@ A comprehensive university database system for managing students, teachers, cour
 ## Entity Relationship Diagram
 ![ER Diagram](docs/ER_diagram.png)
 
+---
+
 ## Setup Instructions
 
 ### Prerequisites
